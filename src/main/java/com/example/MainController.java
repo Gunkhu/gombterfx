@@ -21,7 +21,23 @@ public class MainController {
     }
 
     void startCalc(){
+        //System.out.println("Működik ...");
+        double radius = Double.parseDouble(radiusField.getText());
+        Sphere sphere = new Sphere();
         
+        Double surface = sphere.calcSurface(radius);
+        surfaceField.setText(surface.toString());
+
+        Double volume = sphere.calcVolume(radius);
+        volumeField.setText(volume.toString());
+        
+        String line = makeLine(radius,volume,surface);
+        Storage.writeLine(line);
+        
+    }
+
+    String makeLine(double radius,double surface, double volume){
+        return radius + ":" + surface + ":" + volume + "\n";
     }
 
 }
