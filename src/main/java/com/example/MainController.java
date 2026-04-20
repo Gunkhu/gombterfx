@@ -17,7 +17,11 @@ public class MainController {
 
     @FXML
     void onClickCalcButton(ActionEvent event) {
+        this.startCalc();
+    }
 
+    void startCalc(){
+        
     }
 
 }
